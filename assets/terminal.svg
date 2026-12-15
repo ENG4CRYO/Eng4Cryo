@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="CRYO Engineering Profile Terminal">
+  <title>CRYO — Engineering Profile Terminal</title>
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#101722"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#1E2C42" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#5865F2" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .k { fill: #00D9FF; }
+    .s { fill: #E6EDF3; }
+    .m { fill: #8B949E; }
+    .a { fill: #5865F2; font-weight: 700; }
+    .g { fill: #3FB950; }
+
+    .line { opacity: 0; animation: fadeIn 0.5s ease forwards; }
+    .l1 { animation-delay: 0.1s; }
+    .l2 { animation-delay: 0.3s; }
+    .l3 { animation-delay: 0.5s; }
+    .l4 { animation-delay: 0.7s; }
+    .l5 { animation-delay: 0.9s; }
+    .l6 { animation-delay: 1.1s; }
+    .l7 { animation-delay: 1.3s; }
+    .l8 { animation-delay: 1.5s; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateX(-4px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+
+    .cursor { animation: blink 1.1s step-end infinite; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .line { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .cursor { animation: none !important; }
+    }
+  </style>
+
+  <!-- Container -->
+  <rect x="1" y="1" width="898" height="258" rx="14" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.3"/>
+
+  <!-- Top Bar -->
+  <path d="M 15 1 H 885 A 14 14 0 0 1 899 15 V 34 H 1 V 15 A 14 14 0 0 1 15 1 Z" fill="#0B101B"/>
+  <line x1="1" y1="34" x2="899" y2="34" stroke="#1B2638" stroke-width="1"/>
+  <circle cx="22" cy="17.5" r="4.5" fill="#1F2937" stroke="#334155" stroke-width="1"/>
+  <circle cx="38" cy="17.5" r="4.5" fill="#1F2937" stroke="#334155" stroke-width="1"/>
+  <circle cx="54" cy="17.5" r="4.5" fill="#00D9FF" fill-opacity="0.8"/>
+  <text x="74" y="21.5" class="mono m" font-size="11.5">cryo-profile.json — ~/eng4cryo</text>
+  <text x="822" y="21.5" class="mono m" font-size="11">UTF-8</text>
+
+  <!-- Prompt Line -->
+  <g class="line l1">
+    <text x="26" y="62" class="mono"><tspan class="g">cryo@backend</tspan><tspan class="m">:</tspan><tspan class="a">~</tspan><tspan class="m">$ </tspan><tspan class="s">cat engineer.json</tspan></text>
+  </g>
+
+  <!-- JSON Payload -->
+  <g class="line l2">
+    <text x="26" y="88" class="mono m">{</text>
+  </g>
+  <g class="line l3">
+    <text x="46" y="110" class="mono"><tspan class="k">"identity"</tspan><tspan class="m">: </tspan><tspan class="s">"Mustafa (CRYO / CRYO4DEV)"</tspan><tspan class="m">,</tspan></text>
+  </g>
+  <g class="line l4">
+    <text x="46" y="132" class="mono"><tspan class="k">"role"</tspan><tspan class="m">: </tspan><tspan class="s">"Software Engineer — Backend Development"</tspan><tspan class="m">,</tspan></text>
+  </g>
+  <g class="line l5">
+    <text x="46" y="154" class="mono"><tspan class="k">"core_stack"</tspan><tspan class="m">: [</tspan><tspan class="s">"C#"</tspan><tspan class="m">, </tspan><tspan class="s">".NET / ASP.NET Core"</tspan><tspan class="m">, </tspan><tspan class="s">"PostgreSQL"</tspan><tspan class="m">, </tspan><tspan class="s">"SQL Server"</tspan><tspan class="m">, </tspan><tspan class="s">"Docker"</tspan><tspan class="m">],</tspan></text>
+  </g>
+  <g class="line l6">
+    <text x="46" y="176" class="mono"><tspan class="k">"architecture"</tspan><tspan class="m">: [</tspan><tspan class="s">"Clean Architecture"</tspan><tspan class="m">, </tspan><tspan class="s">"CQRS"</tspan><tspan class="m">, </tspan><tspan class="s">"REST APIs"</tspan><tspan class="m">, </tspan><tspan class="s">"Real-Time SignalR"</tspan><tspan class="m">],</tspan></text>
+  </g>
+  <g class="line l7">
+    <text x="46" y="198" class="mono"><tspan class="k">"background"</tspan><tspan class="m">: </tspan><tspan class="s">"Computer Engineering"</tspan></text>
+  </g>
+  <g class="line l8">
+    <text x="26" y="220" class="mono m">}</text>
+    <text x="26" y="244" class="mono"><tspan class="g">cryo@backend</tspan><tspan class="m">:</tspan><tspan class="a">~</tspan><tspan class="m">$ </tspan></text>
+    <rect x="148" y="232" width="8" height="14" rx="1.5" fill="#00D9FF" class="cursor"/>
+  </g>
+</svg>

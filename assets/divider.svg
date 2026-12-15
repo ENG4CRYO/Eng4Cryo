@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="lineBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080B12" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1E2C42" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.45"/>
+      <stop offset="80%" stop-color="#1E2C42" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#080B12" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#5865F2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .pulse {
+      animation: sweep 5.5s ease-in-out infinite;
+    }
+    @keyframes sweep {
+      0%   { transform: translateX(-180px); opacity: 0; }
+      15%  { opacity: 1; }
+      85%  { opacity: 1; }
+      100% { transform: translateX(920px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none !important; opacity: 0 !important; }
+    }
+  </style>
+
+  <rect x="0" y="11" width="900" height="2" fill="url(#lineBase)"/>
+  <rect x="0" y="11" width="160" height="2" rx="1" fill="url(#pulseGrad)" class="pulse"/>
+  <polygon points="450,7 455,12 450,17 445,12" fill="#00D9FF" fill-opacity="0.85"/>
+</svg>

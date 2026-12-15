@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="205" viewBox="0 0 440 205" role="img" aria-label="Wasl — .NET 10 Ride-Hailing Platform Backend">
+  <title>Wasl — Ride-Hailing Platform Backend</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#101722"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#5865F2"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <rect x="1" y="1" width="438" height="203" rx="14" fill="url(#bg)" stroke="#1B2638" stroke-width="1.3"/>
+  <rect x="24" y="1" width="120" height="2.5" rx="1.25" fill="url(#topBar)"/>
+
+  <!-- Header Row -->
+  <text x="24" y="38" class="sans" font-size="18" font-weight="700" fill="#E6EDF3">Wasl</text>
+  <rect x="304" y="20" width="112" height="22" rx="6" fill="#0B1929" stroke="#00D9FF" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="360" y="35" text-anchor="middle" class="mono" font-size="10.5" fill="#00D9FF">BACKEND API</text>
+
+  <!-- Subtitle -->
+  <text x="24" y="58" class="mono" font-size="11.5" fill="#5865F2">ENG4CRYO/Wasl</text>
+
+  <!-- Description -->
+  <text x="24" y="86" class="sans" font-size="12.5" fill="#C9D1D9">Modular .NET 10 ride-hailing platform backend built with</text>
+  <text x="24" y="104" class="sans" font-size="12.5" fill="#C9D1D9">Clean Architecture, CQRS, Redis GEO dispatch, distributed</text>
+  <text x="24" y="122" class="sans" font-size="12.5" fill="#C9D1D9">locks, Hangfire jobs, and real-time SignalR tracking.</text>
+
+  <!-- Tech Stack Tags -->
+  <g transform="translate(24, 142)">
+    <rect x="0" y="0" width="62" height="22" rx="5" fill="#131D2E" stroke="#1F2E46" stroke-width="1"/>
+    <text x="31" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#E6EDF3">.NET 10</text>
+
+    <rect x="68" y="0" width="84" height="22" rx="5" fill="#131D2E" stroke="#1F2E46" stroke-width="1"/>
+    <text x="110" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#E6EDF3">PostgreSQL</text>
+
+    <rect x="158" y="0" width="76" height="22" rx="5" fill="#131D2E" stroke="#1F2E46" stroke-width="1"/>
+    <text x="196" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#E6EDF3">Redis GEO</text>
+
+    <rect x="240" y="0" width="66" height="22" rx="5" fill="#131D2E" stroke="#1F2E46" stroke-width="1"/>
+    <text x="273" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#E6EDF3">SignalR</text>
+
+    <rect x="312" y="0" width="64" height="22" rx="5" fill="#131D2E" stroke="#1F2E46" stroke-width="1"/>
+    <text x="344" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#E6EDF3">Docker</text>
+  </g>
+
+  <!-- Footer Metadata -->
+  <line x1="24" y1="176" x2="416" y2="176" stroke="#1B2638" stroke-width="1"/>
+  <circle cx="30" cy="191" r="4" fill="#00D9FF"/>
+  <text x="41" y="195" class="mono" font-size="11" fill="#8B949E">C#  •  MediatR + NetArchTest</text>
+  <text x="416" y="195" text-anchor="end" class="mono" font-size="11" fill="#00D9FF">View Repo -&gt;</text>
+</svg>

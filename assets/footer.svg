@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="100" viewBox="0 0 900 100" role="img" aria-label="CRYO4DEV Footer">
+  <title>CRYO4DEV — Engineered with precision</title>
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="50%" stop-color="#101722"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </linearGradient>
+    <linearGradient id="footAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00D9FF" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#5865F2" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#5865F2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .glow { animation: breathe 4.5s ease-in-out infinite; }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glow { animation: none !important; opacity: 0.85 !important; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="98" rx="14" fill="url(#footBg)" stroke="#1B2638" stroke-width="1.2"/>
+  <rect x="90" y="1" width="720" height="2" fill="url(#footAccent)" class="glow"/>
+
+  <text x="450" y="46" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#E6EDF3" letter-spacing="3">CRYO  <tspan fill="#00D9FF">/</tspan>  CRYO4DEV</text>
+  <text x="450" y="70" text-anchor="middle" class="mono" font-size="12" fill="#8B949E">Software Engineer  •  Clean Architecture  •  Scalable Backend Systems</text>
+</svg>

@@ -1,31 +1,114 @@
-<h1 align="center">Hi 👋, I'm Mustafa Aqeel</h1>
-<h3 align="center">A passionate backend developer from Iraq</h3>
-
-- 🔭 I’m currently working on [Wasl Project]((https://github.com/ENG4CRYO/Wasl))
-
-- 🌱 I’m currently learning **Backend Engineering, ApiDesign**
-
-- 💬 Ask me about **C# with Asp.Net Core, Postgresql, Ef, Basic DevOps, Security Api**
-
-- 📫 How to reach me **thhfgnb@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/eng4cryo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="eng4cryo" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/mustafa-aqeel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mustafa-aqeel" height="30" width="40" /></a>
-<a href="https://instagram.com/v.9ge" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="v.9ge" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/eng_cryo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="eng_cryo" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/hero.svg" alt="CRYO — Software Engineer | Backend Developer | C# / .NET" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://linkedin.com/in/mustafa-aqeel" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-101722?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn" />
+  </a>
+  <a href="https://dev.to/eng4cryo" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Dev.to-101722?style=for-the-badge&logo=devdotto&logoColor=00D9FF" alt="Dev.to" />
+  </a>
+  <a href="https://www.leetcode.com/eng_cryo" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LeetCode-101722?style=for-the-badge&logo=leetcode&logoColor=5865F2" alt="LeetCode" />
+  </a>
+  <a href="mailto:thhfgnb@gmail.com">
+    <img src="https://img.shields.io/badge/Email-101722?style=for-the-badge&logo=gmail&logoColor=00D9FF" alt="Email" />
+  </a>
+</p>
 
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ENG4CRYO&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ENG4CRYO&theme=shadow_blue&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ENG4CRYO&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## About Me
 
----
-[![](https://visitcount.itsvg.in/api?id=ENG4CRYO&icon=0&color=0)](https://visitcount.itsvg.in)
+I am **Mustafa** (**CRYO / CRYO4DEV**), a **Software Engineer** with a background in **Computer Engineering**, specializing in backend development with **C#** and **.NET / ASP.NET Core**.
 
+My work centers on designing maintainable, scalable backend systems—applying Clean Architecture, CQRS, relational data modeling, real-time communication, and API security to deliver practical software solutions that hold up in production.
+
+<p align="center">
+  <img src="./assets/terminal.svg" alt="CRYO Engineering Profile Terminal" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
+## Technical Arsenal
+
+| Category | Technologies & Focus |
+| :--- | :--- |
+| **Languages** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="18" height="18" align="absmiddle" alt="C#" /> **C#** &nbsp;•&nbsp; **SQL** &nbsp;•&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="18" height="18" align="absmiddle" alt="C++" /> **C++** |
+| **Backend Development** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="18" height="18" align="absmiddle" alt=".NET" /> **.NET / ASP.NET Core** &nbsp;•&nbsp; **Entity Framework Core** &nbsp;•&nbsp; **REST APIs** &nbsp;•&nbsp; **SignalR** &nbsp;•&nbsp; **MediatR (CQRS)** &nbsp;•&nbsp; **Hangfire** |
+| **Databases** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="18" height="18" align="absmiddle" alt="PostgreSQL" /> **PostgreSQL** &nbsp;•&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="18" height="18" align="absmiddle" alt="Microsoft SQL Server" /> **Microsoft SQL Server** &nbsp;•&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="18" height="18" align="absmiddle" alt="Redis" /> **Redis** |
+| **Tools & Platforms** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="18" height="18" align="absmiddle" alt="Docker" /> **Docker** &nbsp;•&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="18" height="18" align="absmiddle" alt="Git" /> **Git** &nbsp;•&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="18" height="18" align="absmiddle" alt="GitHub Actions" /> **GitHub & Actions** &nbsp;•&nbsp; **OpenAPI / Scalar** &nbsp;•&nbsp; **Serilog** |
+| **Development Practices** | **Clean Architecture** &nbsp;•&nbsp; **CQRS** &nbsp;•&nbsp; **Unit & Architecture Testing (`xUnit`, `NetArchTest`)** &nbsp;•&nbsp; **JWT & API Security** &nbsp;•&nbsp; **CI/CD** |
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/ENG4CRYO/Wasl" target="_blank" rel="noreferrer">
+        <img src="./assets/project-cards/wasl.svg" alt="Wasl — .NET 10 Ride-Hailing Backend" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/ENG4CRYO/CleanStarter-AspNet-Core-Web-Api" target="_blank" rel="noreferrer">
+        <img src="./assets/project-cards/cleanstarter.svg" alt="CleanStarter — ASP.NET Core 10 Web API Template" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/ENG4CRYO/LiveAuction" target="_blank" rel="noreferrer">
+        <img src="./assets/project-cards/liveauction.svg" alt="LiveAuction — Layered .NET 10 Auction API" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/ENG4CRYO/Api_Monitoring" target="_blank" rel="noreferrer">
+        <img src="./assets/project-cards/apiwatchdog.svg" alt="ApiWatchdog — Real-Time ASP.NET Core Monitoring NuGet" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+### Additional Public Repositories
+
+| Repository | Description | Primary Stack |
+| :--- | :--- | :--- |
+| [**Taafi.Api**](https://github.com/ENG4CRYO/Taafi.Api) | Healthcare management backend API with doctor directory, real-time appointment booking, messaging, Hangfire jobs, and Gemini AI assistance. | `.NET 10`, `PostgreSQL`, `EF Core`, `Hangfire`, `JWT / OAuth` |
+| [**TaskManagement.Api**](https://github.com/ENG4CRYO/TaskManagement.Api) | RESTful task management Web API built in C# and ASP.NET Core. | `C#`, `ASP.NET Core`, `REST API` |
+| [**BlogApi**](https://github.com/ENG4CRYO/BlogApi) | Backend Web API for blog content management and publishing workflows. | `C#`, `ASP.NET Core`, `REST API` |
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
+## GitHub Analytics
+
+> Self-hosted analytics SVGs generated directly from the GitHub GraphQL API and refreshed daily via [`.github/workflows/generate-stats.yml`](./.github/workflows/generate-stats.yml).
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./assets/stats/github-stats.svg" alt="GitHub Overview and Streak Statistics" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="./assets/stats/top-languages.svg" alt="Most-Used Programming Languages" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="./assets/stats/contribution-graph.svg" alt="52-Week Contribution Activity Calendar" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="CRYO / CRYO4DEV — Software Engineer" width="100%" />
+</p>

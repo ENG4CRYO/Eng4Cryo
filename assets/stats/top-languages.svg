@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="215" viewBox="0 0 440 215" role="img" aria-label="Most Used Programming Languages for ENG4CRYO">
+  <title>Top Languages — ENG4CRYO</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#101722"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5865F2"/>
+      <stop offset="100%" stop-color="#00D9FF"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .lang-bar {
+      transform-origin: 22px center;
+      transform: scaleX(0);
+      animation: growBar 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes growBar {
+      from { transform: scaleX(0); }
+      to   { transform: scaleX(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lang-bar { animation: none !important; transform: scaleX(1) !important; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="438" height="213" rx="14" fill="url(#bg)" stroke="#1B2638" stroke-width="1.3"/>
+  <rect x="22" y="1" width="130" height="2.5" rx="1.25" fill="url(#accent)"/>
+
+  <text x="22" y="34" class="sans" font-size="15.5" font-weight="700" fill="#E6EDF3">Most-Used Languages</text>
+  <text x="418" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#5865F2">PUBLIC REPOS</text>
+
+  <g>
+    <circle cx="26" cy="62" r="3.5" fill="#00D9FF"/>
+    <text x="36" y="66" class="mono" font-size="11.5" fill="#E6EDF3">C#</text>
+    <text x="418" y="66" text-anchor="end" class="mono" font-size="11" fill="#8B949E">88.9%</text>
+    <rect x="22" y="71" width="396" height="6" rx="3" fill="#131B2B"/>
+    <rect x="22" y="71" width="352.0" height="6" rx="3" fill="#00D9FF" class="lang-bar" style="animation-delay:0.12s"/>
+  </g>
+  <g>
+    <circle cx="26" cy="88" r="3.5" fill="#5865F2"/>
+    <text x="36" y="92" class="mono" font-size="11.5" fill="#E6EDF3">HTML</text>
+    <text x="418" y="92" text-anchor="end" class="mono" font-size="11" fill="#8B949E">11.1%</text>
+    <rect x="22" y="97" width="396" height="6" rx="3" fill="#131B2B"/>
+    <rect x="22" y="97" width="44.0" height="6" rx="3" fill="#5865F2" class="lang-bar" style="animation-delay:0.22s"/>
+  </g>
+
+  <line x1="22" y1="191" x2="418" y2="191" stroke="#1B2638" stroke-width="1"/>
+  <text x="22" y="205" class="mono" font-size="10" fill="#8B949E">Primary language share across 9 code repos • Syncs byte-level via CI</text>
+</svg>
