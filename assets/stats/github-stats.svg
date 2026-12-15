@@ -39,34 +39,34 @@
     <rect x="156" y="58" width="124" height="54" rx="8" fill="#0D1422" stroke="#1B2638" stroke-width="1"/>
     <rect x="156" y="68" width="3" height="34" rx="1.5" fill="#5865F2"/>
     <text x="168" y="79" class="mono" font-size="9" fill="#8B949E" letter-spacing="0.6">TOTAL STARS</text>
-    <text x="168" y="100" class="sans" font-size="17" font-weight="700" fill="#E6EDF3">8</text>
+    <text x="168" y="100" class="sans" font-size="17" font-weight="700" fill="#E6EDF3">11</text>
   </g>
   <g class="stat-item" style="animation-delay:0.26s">
     <rect x="290" y="58" width="124" height="54" rx="8" fill="#0D1422" stroke="#1B2638" stroke-width="1"/>
     <rect x="290" y="68" width="3" height="34" rx="1.5" fill="#00D9FF"/>
     <text x="302" y="79" class="mono" font-size="9" fill="#8B949E" letter-spacing="0.6">CONTRIBUTIONS (1Y)</text>
-    <text x="302" y="100" class="sans" font-size="17" font-weight="700" fill="#E6EDF3">Syncs via CI</text>
+    <text x="302" y="100" class="sans" font-size="17" font-weight="700" fill="#E6EDF3">100</text>
   </g>
   <g class="stat-item" style="animation-delay:0.34s">
     <rect x="22" y="122" width="124" height="54" rx="8" fill="#0D1422" stroke="#1B2638" stroke-width="1"/>
     <rect x="22" y="132" width="3" height="34" rx="1.5" fill="#5865F2"/>
     <text x="34" y="143" class="mono" font-size="9" fill="#8B949E" letter-spacing="0.6">COMMITS (1Y)</text>
-    <text x="34" y="164" class="sans" font-size="17" font-weight="700" fill="#E6EDF3">Syncs via CI</text>
+    <text x="34" y="164" class="sans" font-size="17" font-weight="700" fill="#E6EDF3">94</text>
   </g>
   <g class="stat-item" style="animation-delay:0.42s">
     <rect x="156" y="122" width="124" height="54" rx="8" fill="#0D1422" stroke="#1B2638" stroke-width="1"/>
     <rect x="156" y="132" width="3" height="34" rx="1.5" fill="#00D9FF"/>
     <text x="168" y="143" class="mono" font-size="9" fill="#8B949E" letter-spacing="0.6">CURRENT STREAK</text>
-    <text x="168" y="164" class="sans" font-size="17" font-weight="700" fill="#E6EDF3">Syncs via CI</text>
+    <text x="168" y="164" class="sans" font-size="17" font-weight="700" fill="#E6EDF3">1d</text>
   </g>
   <g class="stat-item" style="animation-delay:0.50s">
     <rect x="290" y="122" width="124" height="54" rx="8" fill="#0D1422" stroke="#1B2638" stroke-width="1"/>
     <rect x="290" y="132" width="3" height="34" rx="1.5" fill="#5865F2"/>
     <text x="302" y="143" class="mono" font-size="9" fill="#8B949E" letter-spacing="0.6">LONGEST STREAK</text>
-    <text x="302" y="164" class="sans" font-size="17" font-weight="700" fill="#E6EDF3">Syncs via CI</text>
+    <text x="302" y="164" class="sans" font-size="17" font-weight="700" fill="#E6EDF3">3d</text>
   </g>
 
   <line x1="22" y1="191" x2="418" y2="191" stroke="#1B2638" stroke-width="1"/>
   <text x="22" y="205" class="mono" font-size="10" fill="#8B949E">Active since 2024</text>
-  <text x="418" y="205" text-anchor="end" class="mono" font-size="10" fill="#8B949E">Run workflow to sync live GraphQL</text>
+  <text x="418" y="205" text-anchor="end" class="mono" font-size="10" fill="#8B949E">Updated 2026-12-15 UTC</text>
 </svg>
