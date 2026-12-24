@@ -68,5 +68,5 @@
 
   <line x1="22" y1="191" x2="418" y2="191" stroke="#1B2638" stroke-width="1"/>
   <text x="22" y="205" class="mono" font-size="10" fill="#8B949E">Active since 2024</text>
-  <text x="418" y="205" text-anchor="end" class="mono" font-size="10" fill="#8B949E">Updated 2026-12-23 UTC</text>
+  <text x="418" y="205" text-anchor="end" class="mono" font-size="10" fill="#8B949E">Updated 2026-12-24 UTC</text>
 </svg>

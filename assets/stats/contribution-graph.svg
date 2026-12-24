@@ -29,7 +29,7 @@
 
   <text x="26" y="34" class="sans" font-size="15.5" font-weight="700" fill="#E6EDF3">Contribution Calendar</text>
   <text x="220" y="34" class="mono" font-size="11.5" fill="#00D9FF">94 contributions in the last year</text>
-  <text x="874" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">Last 52 Weeks • 2026-12-23 UTC</text>
+  <text x="874" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">Last 52 Weeks • 2026-12-24 UTC</text>
 
   <!-- Weekday Labels -->
   <text x="16" y="86" class="mono" font-size="9.5" fill="#8B949E">M</text>
@@ -399,6 +399,7 @@
     <rect x="850" y="76" width="12" height="12" rx="2.5" fill="#131B2B" class="cell" style="animation-delay:0.92s"/>
     <rect x="850" y="92" width="12" height="12" rx="2.5" fill="#131B2B" class="cell" style="animation-delay:0.92s"/>
     <rect x="850" y="108" width="12" height="12" rx="2.5" fill="#131B2B" class="cell" style="animation-delay:0.92s"/>
+    <rect x="850" y="124" width="12" height="12" rx="2.5" fill="#131B2B" class="cell" style="animation-delay:0.92s"/>
   </g>
 
   <!-- Footer & Intensity Legend -->
